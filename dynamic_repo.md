@@ -83,6 +83,8 @@ The important stuff starts in the content file
 
 the "parent" key can be used in cases where EVERY element begins with the same letter, let's say pack.mcmeta and the icon were added in another content pack, and in this one all content is stored in /assets/minecraft/optifine/contentpack83 then you write this in the "parent" value and in other places you skip it.
 
-the "hash" key is a sha1 hashsum
+the "hash" key is a sha1 hashsum.
 
+File "assets/minecraft/optifine/lang/en_us.lang" should be here
+https://yourrp.github.io/repo/assets/minecraft/optifine/lang/en_us.lang
 
