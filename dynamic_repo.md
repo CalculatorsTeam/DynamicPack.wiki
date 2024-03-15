@@ -88,3 +88,5 @@ the "hash" key is a sha1 hashsum.
 File "assets/minecraft/optifine/lang/en_us.lang" should be here
 https://yourrp.github.io/repo/assets/minecraft/optifine/lang/en_us.lang
 
+## https://myrp.github.io/repo/dynamicmcpack.repo.build
+This file contain duplicate of json "build" value as plain text!
