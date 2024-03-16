@@ -21,7 +21,7 @@
 
 Mod support verify uploader by OpenPGP
 use `public_key` for it, OR enable flag `sign_no_required` to true.
-See [wiki:dynamic_repo_security](/dynamic_repo_secure)
+See [wiki:dynamic_repo_security](dynamic_repo_secure)
 
 `-------`
 
