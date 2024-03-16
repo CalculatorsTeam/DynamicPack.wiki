@@ -10,11 +10,21 @@
   },
   "remote": {
     "type": "dynamic_repo",
-    "url": "https://myrp.github.io/repo"
+    "url": "https://myrp.github.io/repo",
+    "sign_no_required": true,
+    "public_key": "BASE64 RSA OpenPGP PUBLIC KEY HERE"
   },
   "formatVersion": 1
 }
 ```
+`-------`
+
+Mod support verify uploader by OpenPGP
+use `public_key` for it, OR enable flag `sign_no_required` to true.
+See [wiki:dynamic_repo_security](/dynamic_repo_secure)
+
+`-------`
+
 In this example, the repository will be hosted on GitHub pages https://myrp.github.io/repo
 
 But you can use any site, or its separate folder, for example you can use it like this: https://raw.githubusercontent.com/AdamCalculator/DynamicPack/main/
