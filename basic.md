@@ -4,6 +4,7 @@ The mod supports both resource packs in .zip format and resource packs in the fo
 inside the resource pack there should be a file `dynamicmcpack.json`
 
 `./minecraft/resourcepacks/MegaPack/dynamicmcpack.json`...
+`./minecraft/resourcepacks/SuperPack.zip!/dynamicmcpack.json`...
 
 ## Schema
 the average file looks like this
