@@ -23,7 +23,7 @@ the average file looks like this
 * remote - data for sync this pack
 * current - metadata about current (client) pack
 
-[TL;DR All keys in schema](schema_full_info)
+[TL;DR All keys in **dynamicmcpack.json** (client)](schema_client_fullinfo)
 
 ## End of page
 Good look!
