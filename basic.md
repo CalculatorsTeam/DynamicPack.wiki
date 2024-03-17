@@ -22,3 +22,8 @@ the average file looks like this
 * formatVersion currently 1
 * remote - data for sync this pack
 * current - metadata about current (client) pack
+
+[TL;DR All keys in schema](schema_full_info)
+
+## End of page
+Good look!
