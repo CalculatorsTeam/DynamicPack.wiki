@@ -11,7 +11,10 @@
   "remote": {
     "type": "dynamic_repo",
     "url": "https://myrp.github.io/repo",
-    "sign_no_required": true,
+
+    // select one of: sign_no_required is true or public_key
+    // WIKI: https://github.com/AdamCalculator/DynamicPack/wiki/dynamic_repo_secure
+    "sign_no_required": true, 
     "public_key": "BASE64 RSA OpenPGP PUBLIC KEY HERE"
   },
   "formatVersion": 1
