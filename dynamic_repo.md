@@ -46,7 +46,8 @@ Let's look at the contents of the first file
   "contents": [
     {
       "id": "generic",
-      "url": "content_generic.json"
+      "url": "content_generic.json",
+      "hash": "hash_of_file_at_url_or_hash_of_uncompressed_file_if_you_uses_url_compressed"
     }
   ]
 }
