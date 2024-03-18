@@ -67,7 +67,7 @@
      // ATTENTION: If the developer of a resource pack is hacked, then without verification he will be able to download his resource pack to you, with any content! (uncensored for example)
      "sign_no_required": true
 
-     // required one of: sign_no_required is true of valid public_key (see verifying dynamic-repo in wiki!)
+     // required one of: sign_no_required is true OR valid public_key (see verifying dynamic-repo in wiki!)
   },
   
 }
