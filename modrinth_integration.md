@@ -17,3 +17,7 @@
 ```
 
 When uploading a version to modrinth, the version_number field must match in the file you are uploading and in the upload settings on modrinth itself.
+
+
+## IDEA / Not released
+if remote.game_version == "current" then use current client version (automatically updates resourcepacks after update minecraft...)
