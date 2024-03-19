@@ -1,6 +1,9 @@
 # Dynamic repo
 **Dynamic repositories are repositories that require participation from their owner, but in return, when updating, only the missing files are downloaded, and not the entire package.**
 
+## CursedEveryday
+I support my resource pack [CursedEveryday.zip](https://github.com/AdamCalculator/CursedEveryday) You can test the mod on it, and also view its source code files
+
 ## Configure resourcepack
 `.minecraft/resourcepack/MyRP.zip!/dynamicmcpack.json`
 ```json
