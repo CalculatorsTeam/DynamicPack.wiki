@@ -4,6 +4,8 @@
 ## CursedEveryday
 I support my resource pack [CursedEveryday.zip](https://github.com/AdamCalculator/CursedEveryday) You can test the mod on it, and also view its source code files
 
+There are also python scripts to make work easier
+
 ## Configure resourcepack
 `.minecraft/resourcepack/MyRP.zip!/dynamicmcpack.json`
 ```json
