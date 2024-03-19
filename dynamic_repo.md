@@ -65,6 +65,7 @@ The important stuff starts in the content file
   "formatVersion": 1,
   "content": {
     "parent": "",
+    "remote_parent": "pack_folder",
     "files": {
       "pack.png": {
         "hash": "66a7820917394710ab341a84ea38e7f2daf8288e"
