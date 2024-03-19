@@ -15,7 +15,11 @@
     // select one of: sign_no_required is true or public_key
     // WIKI: https://github.com/AdamCalculator/DynamicPack/wiki/dynamic_repo_secure
     "sign_no_required": true, 
-    "public_key": "BASE64 RSA OpenPGP PUBLIC KEY HERE"
+    "public_key": "BASE64 RSA OpenPGP PUBLIC KEY HERE",
+    
+    "content_override": {
+      "content_sounds": false
+    }
   },
   "formatVersion": 1
 }
@@ -38,7 +42,7 @@ After the link there should be some mod files, and they will be accessed like th
 
 Let's look at the contents of the first file
 `dynamicmcpack.repo.json`
-```json
+```json5
 {
   "formatVersion": 1,
   "build": 12,
@@ -47,7 +51,13 @@ Let's look at the contents of the first file
     {
       "id": "generic",
       "url": "content_generic.json",
-      "hash": "hash_of_file_at_url_or_hash_of_uncompressed_file_if_you_uses_url_compressed"
+      "hash": "hash_of_file_at_url_or_hash_of_uncompressed_file_if_you_uses_url_compressed",
+      "required": true // cannot be disabled by client remote.content_override
+    },
+    {
+      "id": "content_sounds",
+      "url": "content_sounds.json",
+      "hash": "hash_of_file_at_url_or_hash_of_uncompressed_file_if_you_uses_url_compressed",
     }
   ]
 }
@@ -99,6 +109,9 @@ The important stuff starts in the content file
 the "parent" key can be used in cases where EVERY element begins with the same letter, let's say pack.mcmeta and the icon were added in another content pack, and in this one all content is stored in /assets/minecraft/optifine/contentpack83 then you write this in the "parent" value and in other places you skip it.
 
 the "hash" key is a sha1 hashsum.
+
+"remote_parent" is a dir inside you https://yourrp.github.io/repo/
+for example "remote_parent" is "folder_pack". Then mod be download files from https://yourrp.github.io/repo/folder_pack/
 
 File "assets/minecraft/optifine/lang/en_us.lang" should be here
 https://yourrp.github.io/repo/assets/minecraft/optifine/lang/en_us.lang
