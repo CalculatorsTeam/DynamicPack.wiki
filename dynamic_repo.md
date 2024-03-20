@@ -15,7 +15,7 @@ There are also python scripts to make work easier
     // this key mod write automatically. Currently using only in logs...
     "known_contents": {
       "id_of_content": {
-        "hash": "sha1hash here equals with dynamcmcpack.repo.json{}.contents["hash"]",
+        "hash": "sha1hash here equals with dynamcmcpack.repo.json{}.contents[\"hash\"]",
         "required": true // if key missing, required=false equals in repo.
       }
     },
