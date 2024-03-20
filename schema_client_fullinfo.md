@@ -3,12 +3,24 @@
 {
   "formatVersion": 1, // Currently is one.
 
-  // (required) Current block. Contains metadata about current state of downloaded pack.
+  // (required) Current block. Contains metadata about current state of downloaded pack. Mod overwrite this after update
   "current": {
     // (long) Only for remote.type=="dynamic_repo"
     // see dynamic-repo documentation
     // (required if remote type is dynamic_repo)
     "build": 0,
+
+
+    // (jsonobject) Only for remote.type=="dynamic_repo"
+    // see dynamic-repo documentation
+    // (mod manage automatically, currently using only in logs... if remote type is dynamic_repo)
+    // this overwrite on every update
+    "known_contents": {
+        "id_of_content": {
+          "hash": "sha1hash here",
+          "required": true // if key missing, required=false
+        }
+    },
 
     // (str) Only for remote.type=="modrinth".
     // for understands modrinth api: see this: https://api.modrinth.com/v2/project/default-dark-mode/version
@@ -38,13 +50,14 @@
 
 
     // --- SPECIFY FOR remote.type == "modrinth" SPECIFY FOR ---
-    // all keys required
 
     // (str) mod will downloads latest pack version with this game version
+    // "current" value for mod uses launched minecraft version automatically
+    // if key missing, game_version = "current"
     "game_version": "1.20.1",
 
     
-    // (str) project id in modrinth
+    // (str) (required) project id in modrinth
     "modrinth_project_id": "better-leaves",
     
 
@@ -65,9 +78,13 @@
   
      // (optional) No verify update-uploader
      // ATTENTION: If the developer of a resource pack is hacked, then without verification he will be able to download his resource pack to you, with any content! (uncensored for example)
-     "sign_no_required": true
+     "sign_no_required": true,
 
      // required one of: sign_no_required is true OR valid public_key (see verifying dynamic-repo in wiki!)
+
+     "content_override": {
+        "content_id_here": false // all packs true by default (if key missing here)
+     }
   },
   
 }
