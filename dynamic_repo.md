@@ -65,7 +65,7 @@ Let's look at the contents of the first file
       "id": "generic",
       "url": "content_generic.json",
       "hash": "hash_of_file_at_url_or_hash_of_uncompressed_file_if_you_uses_url_compressed",
-      "required": true // cannot be disabled by client remote.content_override
+      "required": true // (optional) cannot be disabled by client remote.content_override
     },
     {
       "id": "content_sounds",
