@@ -59,6 +59,7 @@ Let's look at the contents of the first file
   "formatVersion": 1,
   "build": 12,
   "name": "MyRP",
+  "minimal_mod_build": 0, // (optional)
   "contents": [
     {
       "id": "generic",
