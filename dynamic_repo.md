@@ -12,7 +12,7 @@ There are also python scripts to make work easier
 {
   "current": {
     "build": 12,
-    // this key mod write automatically. Currently using only in logs...
+    // this key mod manage automatically. You may not set it
     "known_contents": {
       "id_of_content": {
         "hash": "sha1hash here equals with dynamcmcpack.repo.json{}.contents[\"hash\"]",
