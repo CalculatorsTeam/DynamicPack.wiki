@@ -56,7 +56,7 @@ Let's look at the contents of the first file
 `dynamicmcpack.repo.json`
 ```json5
 {
-  "formatVersion": 1,
+  "formatVersion": 1, // mandatory
   "build": 12,
   "name": "MyRP",
   "minimal_mod_build": 0, // (optional)
@@ -65,7 +65,8 @@ Let's look at the contents of the first file
       "id": "generic",
       "url": "content_generic.json",
       "hash": "hash_of_file_at_url_or_hash_of_uncompressed_file_if_you_uses_url_compressed",
-      "required": true // (optional) cannot be disabled by client remote.content_override
+      "required": true, // (optional) cannot be disabled by client remote.content_override and in settings this button will not be active
+      "name": "" // (optional) visible name in "Contents..." screen
     },
     {
       "id": "content_sounds",
