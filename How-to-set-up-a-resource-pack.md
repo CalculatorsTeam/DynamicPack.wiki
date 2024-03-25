@@ -7,6 +7,10 @@ In order for the mod to understand that the pack is supported, there must be a s
 ## Pack located in Modrinth
 If your package is in the Modrinth service, you need the resource pack to have a file `dynamicmcpack.json` with the following contents
 
+⚠️ The json specification does not support `//comments`!
+
+⚠️ Before save, validate json [here](https://jsonformatter.curiousconcept.com/)
+
 ```json5
 {
     "formatVersion": 1, // do not touch this number
