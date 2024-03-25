@@ -34,9 +34,26 @@ If your package is in the Modrinth service, you need the resource pack to have a
 
       "modrinth_project_id": "bettertables", // enter modrinth project id
       "type": "modrinth" // mandatory
-    },
-
+    }
 }
+```
+
+
+#### A valid file looks something like this
+```json
+{
+    "formatVersion": 1,
+    "current": {
+      "version_number": "v1.5.2",
+      "version": "C3g8SK9O"
+    },
+    "remote": {
+      "game_version": "1.20.1",
+      "modrinth_project_id": "bettertables",
+      "type": "modrinth"
+    }
+}
+
 ```
 **`version_number` and `version` located here**
 ![image](https://github.com/AdamCalculator/DynamicPack/assets/156993728/5c5f2d49-2b94-4f3c-ae98-6b1e272234cf)
