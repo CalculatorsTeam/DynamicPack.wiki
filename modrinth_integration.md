@@ -1,5 +1,5 @@
 # Modrinth integration
-**If you want your resource pack to be automatically updated using this mod from the [Modrinth](https://modrinth.com) servers, you need to take a couple of simple steps.**
+**If you want your resource pack to be automatically updates using this mod from the [Modrinth](https://modrinth.com) servers, you need to take a couple of simple steps.**
 
 ## Add file `dynamicmcpack.json` to root of you pack zip file.
 ```json5
