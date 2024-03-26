@@ -2,6 +2,9 @@
 
 This mod allows users to no longer worry about updating their resource packs.
 
+# Translates
+* Wiki on 🇷🇺`russian language` available in discord: [*link*](https://discord.com/invite/mA79mBFFUt)
+
 ## Content
 1. [Basic](./basic) - read this.
 2. [Setup resoucepack](./How-to-set-up-a-resource-pack)
